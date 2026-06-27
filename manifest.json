@@ -1,0 +1,23 @@
+{
+    "name": "Guia de Transporte",
+    "short_name": "Guia Transporte",
+    "description": "Gerador de guias de transporte para BOBCAP",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#f5f5f5",
+    "theme_color": "#2c3e50",
+    "icons": [
+        {
+            "src": "favicon/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "favicon/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
